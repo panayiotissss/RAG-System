@@ -1,0 +1,9 @@
+PyMuPDF
+openai
+python-dotenv
+fastapi
+uvicorn
+pydantic
+tenacity
+numpy
+apscheduler

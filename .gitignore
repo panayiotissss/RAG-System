@@ -1,0 +1,52 @@
+# Secrets — never commit
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Runtime data & logs
+chat.db
+chat.db.starter
+*.db
+*.db-journal
+chatbot.log
+*.log
+
+# Large media (use OneDrive/SharePoint for demo videos)
+*.mp4
+*.mov
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Test / coverage
+.coverage
+.pytest_cache/
+htmlcov/
+
+
+docs/
